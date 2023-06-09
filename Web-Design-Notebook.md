@@ -1,4 +1,3 @@
-# Web Design Notebook
 
 ###### Note for Viewer~
 ###### Created: 鄭石光/資工系
